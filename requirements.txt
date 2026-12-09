@@ -1,0 +1,8 @@
+tensorflow>=2.15
+scikit-learn
+pandas
+numpy
+matplotlib
+pillow
+opencv-python
+kaggle
