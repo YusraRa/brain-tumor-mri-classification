@@ -78,5 +78,5 @@ The notebook was developed on Google Colab with a T4 GPU (Python 3.12, TensorFlo
 
 ## Team and contributions
 
-- **Yusra Rayyan**: wrote most of the code (data audit and deduplication, training pipeline, models, evaluation, SmoothGrad).
+- **Yusra Rayyan**: contributed mostly to the coding side, and to some of the writing.
 - **Haya Abo Salook** and **Shahd Jaber**: contributed parts of the code and co-wrote the project report.
