@@ -81,6 +81,3 @@ The notebook was developed on Google Colab with a T4 GPU (Python 3.12, TensorFlo
 - **Yusra Rayyan**: contributed mostly to the coding side, and to some of the writing.
 - **Haya Abo Salook** and **Shahd Jaber**: contributed parts of the code and co-wrote the project report.
 
-## Report
-
-The full project report, [report.pdf](report.pdf), covers the literature review, the duplicate analysis, the Grad-CAM attempt and brain-masking experiment, and the discussion.
